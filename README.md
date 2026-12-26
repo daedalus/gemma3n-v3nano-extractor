@@ -1,5 +1,7 @@
 # v3nano GGUF extractor
 
+I, Darío Clavijo can only take credit for prompting several LLMs to make this piece of work.
+
 Turn the Gemma-3n (E2B, "v3nano") on-device model that ships inside Chromium
 into a single **unquantized GGUF** that `llama.cpp` can load and run.
 
